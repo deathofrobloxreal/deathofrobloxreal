@@ -19,6 +19,21 @@
  ⠀⠀<br />
  <p align="center">
  ⠀⠀⠀⠀𝄞⠀⊹₊⠀⠀⠀🌹 ⠀⠀ace attorney, dandys world, and other fandoms along the way<3 <br />
+   <p align="center">
+ <details>
+ <summary>♡ ⠀said fandoms⠀⠀</summary>
+   Ouran High School Host Club (shocker)
+   Enneahumans (enneagram too but thats not a fandom technically)
+   Doki Doki Literature Club!  
+   Mouthwashing
+   I Have No Mouth And I Must Scream
+   The Amazing Digital Circus
+   Catch!Teeniepings (up to dessert town only)
+   Studio Investigrave games
+   Among Us Show
+   I forgot the rest-
+ </details>
+   
  ⠀back on going afk often, i also leave abruptly most the time for all the reasons out there... do not think i have died YET i am still here⠀⠀ <br />
   im not a fictkin or irl of any characters; i just like them a lot! ۶ৎ    𓏻 𓈒⠀⠀
  </p>
