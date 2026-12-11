@@ -18,7 +18,7 @@
 
  ⠀⠀<br />
  <p align="center">
- ⠀⠀⠀⠀𝄞⠀⊹₊⠀⠀⠀🌹 ⠀⠀ace attorney, dandys world, and other fandoms along the way<3
+ ⠀⠀⠀⠀𝄞⠀⊹₊⠀⠀⠀🌹 ⠀⠀ace attorney, dandys world, and other fandoms along the way<3 <br />
 
 <p align="center">
  <details>
