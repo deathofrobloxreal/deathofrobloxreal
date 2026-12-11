@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  ⊹ ࣪ ˖ ໒꒱ <br />
-  taco ♡
+  ⊹ ࣪ ⠀⠀˖ ⠀⠀⠀໒꒱ <br />
+  taco ⠀⠀♡⠀⠀⠀aroace⠀⠀any pronouns
 </p>
 ![AHHHHHH](https://cdn.imageurlgenerator.com/uploads/6ee82dae-5908-41af-aa87-61687d286bb8.gif)
 ![obnoxious](https://cdn.imageurlgenerator.com/uploads/fde1dbab-620c-4bb1-b82d-48c35ca394e2.gif)
