@@ -19,7 +19,8 @@
  ⠀⠀<br />
  <p align="center">
  ⠀⠀⠀⠀𝄞⠀⊹₊⠀⠀⠀🌹 ⠀⠀ace attorney, dandys world, and other fandoms along the way<3 <br />
- hhhh <br />
+ ⠀back on going afk often, i also leave abruptly most the time for all the reasons out there... do not think i have died YET i am still here⠀⠀ <br />
+  im not a fictkin or irl of any characters; i just like them a lot! ۶ৎ    𓏻 𓈒⠀⠀
  </p>
     ⠀⠀<br />
         ⠀⠀<br />
@@ -32,13 +33,18 @@
    <p align="center">
  ⠀໒ ‌𓏻 𓈒⠀⠀⠀no dni, just treat everyone nicely and with respect regardless and were okay 💕! <br />
  i dont talk a lot unless i initiate, and most the things i say is straight bull 💀 dont take me too seriously <br />
+   🧸  i also take my time getting used to people. initiating first is something i wont do unless were close! <br />
+                  ⠀⠀<br />
+             ⠀⠀<br />
+  ⊹ ࣪ ⠀💖⠀⠀˖ ⠀⠀⠀໒꒱ <br />
+              ⠀⠀<br /> 
+
+
+               ⠀⠀໒ ♡⠀⠀⠀    "its a hosts job to make every girl happy!"
+     
  </p>
     ⠀⠀<br />
         ⠀⠀<br />
 
-</p>
-![AHHHHHH](https://cdn.imageurlgenerator.com/uploads/6ee82dae-5908-41af-aa87-61687d286bb8.gif)
-![obnoxious](https://cdn.imageurlgenerator.com/uploads/fde1dbab-620c-4bb1-b82d-48c35ca394e2.gif)
-![mon amiiiiiiii](https://cdn.imageurlgenerator.com/uploads/022830ca-b84b-47b5-93d4-c6320ae07f03.gif)
 
 
