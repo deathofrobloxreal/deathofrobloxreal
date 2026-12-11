@@ -18,8 +18,8 @@
 
  ⠀⠀<br />
  <p align="center">
- ⠀໒ ‌𓏻 𓈒⠀⠀⠀no dni, just treat everyone nicely and with respect regardless and were okay 💕! <br />
- i dont talk a lot unless i initiate, and most the things i say is straight bull 💀 dont take me too seriously <br />
+ ⠀⠀⠀⠀𝄞⠀⊹₊⠀⠀⠀🌹 ⠀⠀ace attorney, dandys world, and other fandoms along the way<3 <br />
+ hhhh <br />
  </p>
     ⠀⠀<br />
         ⠀⠀<br />
