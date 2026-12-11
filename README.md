@@ -19,6 +19,7 @@
  ⠀⠀<br />
  <p align="center">
  ⠀⠀⠀⠀𝄞⠀⊹₊⠀⠀⠀🌹 ⠀⠀ace attorney, dandys world, and other fandoms along the way<3 <br />
+   
    <p align="center">
  <details>
  <summary>♡ ⠀said fandoms⠀⠀</summary>
@@ -33,6 +34,7 @@
    Among Us Show
    I forgot the rest-
  </details>
+   </p>
    
  ⠀back on going afk often, i also leave abruptly most the time for all the reasons out there... do not think i have died YET i am still here⠀⠀ <br />
   im not a fictkin or irl of any characters; i just like them a lot! ۶ৎ    𓏻 𓈒⠀⠀
