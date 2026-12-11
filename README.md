@@ -18,11 +18,12 @@
 
  ⠀⠀<br />
  <p align="center">
- ⠀⠀⠀⠀𝄞⠀⊹₊⠀⠀⠀🌹 ⠀⠀ace attorney, dandys world, and other fandoms along the way<3 <br />
-   
-   <p align="center">
+ ⠀⠀⠀⠀𝄞⠀⊹₊⠀⠀⠀🌹 ⠀⠀ace attorney, dandys world, and other fandoms along the way<3
+
+<p align="center">
  <details>
- <summary>♡ ⠀said fandoms⠀⠀</summary>
+ <summary>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀♡ ⠀said fandoms⠀⠀</summary>
+   <p align="center">
    Ouran High School Host Club (shocker) <br />
    Enneahumans (enneagram too but thats not a fandom technically) <br />
    Doki Doki Literature Club! <br />
@@ -33,13 +34,15 @@
    Studio Investigrave games <br />
    Among Us Show <br />
    I forgot the rest-
- </details>
    </p>
+ </details>
+</p>
 
-   <p align="center">
+
+ <p align="center">
  ⠀back on going afk often, i also leave abruptly most the time for all the reasons out there... do not think i have died YET i am still here⠀⠀ <br />
   im not a fictkin or irl of any characters; i just like them a lot! ۶ৎ    𓏻 𓈒⠀⠀
- </p>
+     </p>
     ⠀⠀<br />
         ⠀⠀<br />
     
