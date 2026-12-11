@@ -35,7 +35,8 @@
    I forgot the rest-
  </details>
    </p>
-   
+
+   <p align="center">
  ⠀back on going afk often, i also leave abruptly most the time for all the reasons out there... do not think i have died YET i am still here⠀⠀ <br />
   im not a fictkin or irl of any characters; i just like them a lot! ۶ৎ    𓏻 𓈒⠀⠀
  </p>
