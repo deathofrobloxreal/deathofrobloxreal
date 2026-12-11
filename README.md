@@ -23,15 +23,15 @@
    <p align="center">
  <details>
  <summary>♡ ⠀said fandoms⠀⠀</summary>
-   Ouran High School Host Club (shocker)
-   Enneahumans (enneagram too but thats not a fandom technically)
-   Doki Doki Literature Club!  
-   Mouthwashing
-   I Have No Mouth And I Must Scream
-   The Amazing Digital Circus
-   Catch!Teeniepings (up to dessert town only)
-   Studio Investigrave games
-   Among Us Show
+   Ouran High School Host Club (shocker) <br />
+   Enneahumans (enneagram too but thats not a fandom technically) <br />
+   Doki Doki Literature Club! <br />
+   Mouthwashing <br />
+   I Have No Mouth And I Must Scream <br />
+   The Amazing Digital Circus <br />
+   Catch!Teeniepings (up to dessert town only) <br />
+   Studio Investigrave games <br />
+   Among Us Show <br />
    I forgot the rest-
  </details>
    </p>
