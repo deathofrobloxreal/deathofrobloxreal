@@ -6,7 +6,7 @@
    ⠀⠀<br />
   ⊹ ࣪ ⠀💖⠀⠀˖ ⠀⠀⠀໒꒱ <br />
   ⠀⠀<br />
-  taco ⠀⠀໒ ♡⠀⠀⠀aroace⠀⠀any pronouns <br />
+  taco ⠀⠀໒ ♡⠀⠀⠀aroace⠀⠀any pronouns⠀ 𝄞⠀⠀pangender⠀<br />
   🌸⠀   INTJ 5w6 sp/so⠀ ‌𓏻 𓈒⠀⠀⠀<br />
   i go afk unnoticed a lot!!! w2i if im aurafarming or something!!! <br />
    ⠀⠀<br />
