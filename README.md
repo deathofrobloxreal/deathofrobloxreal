@@ -7,7 +7,7 @@
   ⊹ ࣪ ⠀💖⠀⠀˖ ⠀⠀⠀໒꒱ <br />
   ⠀⠀<br />
   taco ⠀⠀໒ ♡⠀⠀⠀aroace⠀⠀any pronouns <br />
-  🌸⠀ INTJ 5w6 sp/so⠀⠀⠀⠀ ‌𓏻 𓈒⠀⠀⠀<br />
+  🌸⠀   INTJ 5w6 sp/so⠀ ‌𓏻 𓈒⠀⠀⠀<br />
   i go afk unnoticed a lot!!! w2i if im aurafarming or something!!! <br />
    ⠀⠀<br />
     ⠀⠀<br />
@@ -57,7 +57,7 @@
    🧸  i also take my time getting used to people. initiating first is something i wont do unless were close! <br />
                   ⠀⠀<br />
              ⠀⠀<br />
-  ⊹ ࣪ ⠀💖⠀⠀˖ ⠀⠀⠀໒꒱ <br />
+  ⊹ ࣪ ⠀🍰⠀⠀˖ ⠀⠀⠀໒꒱ <br />
               ⠀⠀<br /> 
 
 
