@@ -29,9 +29,7 @@
  ⠀back on going afk often, i also leave abruptly most the time for all the reasons out there. <br />
      🌸⠀   i can go silent/unresponsive mid convo, my bad in advance!!! <br />
   ໒꒱  i dont use tonetags aside from /sil /j ect. ask for tonetags if needed! <br />
- </p>
-
-    <p align="center">
+       ⠀⠀<br />
   im not a fictkin or irl of any characters; i just like them a lot! ۶ৎ    𓏻 𓈒⠀⠀
     ⠀⠀<br />
         ⠀⠀<br />
