@@ -16,9 +16,6 @@
    ⠀⠀<br />
     ⠀⠀<br />
 
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀♡⠀⠀ ‌𓏻⠀⠀⠀⠀⠀are you missing me?⠀⠀ 𓈒⠀⠀⠀𓈒⠀
--------------------------------------------------------------------
-
 
   <p align="center">
   <img src="https://cdn.imageurlgenerator.com/uploads/fde1dbab-620c-4bb1-b82d-48c35ca394e2.gif"/>
