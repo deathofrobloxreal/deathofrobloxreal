@@ -26,35 +26,14 @@
  <p align="center">
  ⠀⠀⠀⠀𝄞⠀⊹₊⠀⠀⠀🌹 ⠀⠀ace attorney, dandys world, and other fandoms along the way<3 <br />
  my fandoms aside from the two mentioned above will shift frequently regarding activity. i dont leave fandoms! <br />
-
-<p align="center">
- <details>
- <summary>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀♡ ⠀said fandoms⠀⠀</summary>
-   <p align="center">
-   Ouran High School Host Club (shocker) <br />
-   Enneahumans (enneagram too but thats not a fandom technically) <br />
-   Doki Doki Literature Club! <br />
-   Mouthwashing <br />
-   I Have No Mouth And I Must Scream <br />
-   The Amazing Digital Circus <br />
-   Catch!Teeniepings (up to dessert town only) <br />
-   Studio Investigrave games <br />
-   Among Us Show <br />
-   I forgot the rest-
-   </p>
- </details>
-</p>
-
-
- <p align="center">
  ⠀back on going afk often, i also leave abruptly most the time for all the reasons out there. <br />
    i can go silent/unresponsive mid convo, my bad in advance!!! <br />
   ໒꒱  i dont use tonetags aside from /sil /j ect. ask for tonetags if needed! <br />
    
   im not a fictkin or irl of any characters; i just like them a lot! ۶ৎ    𓏻 𓈒⠀⠀
-     </p>
     ⠀⠀<br />
         ⠀⠀<br />
+        </p>
     
   
   <p align="center">
