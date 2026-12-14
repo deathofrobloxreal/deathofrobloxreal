@@ -26,12 +26,10 @@
  <p align="center">
  ⠀⠀⠀⠀𝄞⠀⊹₊⠀⠀⠀🌹 ⠀⠀ace attorney, dandys world, and other fandoms along the way<3 <br />
  my fandoms aside from the two mentioned above will shift frequently regarding activity. i dont leave fandoms! <br />
+    🧸    i like my ocs, psychology, philosophy, procrastinating, drawing & writing! maybe coding too.. <br />
        ⠀⠀<br />
- ⠀back on going afk often, i also leave abruptly most the time for all the reasons out there. <br />
-     🌸⠀   i can go silent/unresponsive mid convo, my bad in advance!!! <br />
-  ໒꒱  i dont use tonetags aside from /sil /j ect. ask for tonetags if needed! <br />
-       ⠀⠀<br />
-  im not a fictkin or irl of any characters; i just like them a lot! ۶ৎ    𓏻 𓈒⠀⠀
+   c+h always regardless of status (int, dni, ect)! but do note c+h doesnt equal to me talking to you automatically/that im looking for convo <br />
+  ♡ im not a fictkin or irl of any characters; i just like them a lot! ۶ৎ    𓏻 𓈒⠀⠀
     ⠀⠀<br />
         ⠀⠀<br />
         </p>
@@ -44,6 +42,10 @@
    <p align="center">
  ⠀໒ ‌𓏻 𓈒⠀⠀⠀no dni, just treat everyone nicely and with respect regardless and were okay 💕! <br />
      18+ interact with caution/casually. choose your words with intent... <br />
+      ⠀back on going afk often, i also leave abruptly most the time for all the reasons out there. <br />
+     🌸⠀   i can go silent/unresponsive mid convo, my bad in advance!!! <br />
+                       ⠀⠀<br />
+  ໒꒱  i dont use tonetags aside from /sil /j ect. ask for tonetags if needed! <br />
  i dont talk a lot unless i initiate, and most the things i say is straight bull 💀 dont take me too seriously <br />
    🧸  i also take my time getting used to people. initiating first is something i wont do unless were close! <br />
                   ⠀⠀<br />
